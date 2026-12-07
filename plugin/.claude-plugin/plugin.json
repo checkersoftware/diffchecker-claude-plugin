@@ -9,8 +9,11 @@
   },
   "license": "MIT",
   "homepage": "https://www.diffchecker.com/mcp/",
+  "repository": "https://github.com/checkersoftware/diffchecker-claude-plugin",
+  "documentationUrl": "https://www.diffchecker.com/mcp/",
   "privacyPolicyUrl": "https://www.diffchecker.com/desktop-privacy/",
   "supportUrl": "https://www.diffchecker.com/contact/",
+  "termsOfServiceUrl": "https://www.diffchecker.com/eula/",
   "icon": "./.claude-plugin/icon.png",
   "keywords": ["diff", "compare", "redline", "docx", "pdf", "spreadsheet"]
 }
