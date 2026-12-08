@@ -2,18 +2,18 @@
   "name": "diffchecker",
   "displayName": "Diffchecker",
   "version": "0.2.6",
-  "description": "Redline Word and PDF documents and compare text, images, and spreadsheets on your computer with Diffchecker Desktop.",
+  "description": "Compare and redline Word and PDF documents to highlight differences between versions, and diff text, images, and spreadsheets on your computer with Diffchecker Desktop.",
   "author": {
     "name": "Diffchecker",
     "url": "https://www.diffchecker.com"
   },
   "license": "MIT",
-  "homepage": "https://www.diffchecker.com/mcp/",
+  "homepage": "https://www.diffchecker.com",
   "repository": "https://github.com/checkersoftware/diffchecker-claude-plugin",
   "documentationUrl": "https://www.diffchecker.com/mcp/",
   "privacyPolicyUrl": "https://www.diffchecker.com/desktop-privacy/",
   "supportUrl": "https://www.diffchecker.com/contact/",
   "termsOfServiceUrl": "https://www.diffchecker.com/eula/",
   "icon": "./.claude-plugin/icon.png",
-  "keywords": ["diff", "compare", "redline", "docx", "pdf", "spreadsheet"]
+  "keywords": ["diff", "difference", "compare", "redline", "docx", "pdf", "spreadsheet"]
 }

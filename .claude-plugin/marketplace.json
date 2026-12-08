@@ -11,7 +11,7 @@
     {
       "name": "diffchecker",
       "source": "./plugin",
-      "description": "Redline Word and PDF documents and compare text, images, and spreadsheets on your computer with Diffchecker Desktop."
+      "description": "Compare and redline Word and PDF documents to highlight differences between versions, and diff text, images, and spreadsheets on your computer with Diffchecker Desktop."
     }
   ]
 }
