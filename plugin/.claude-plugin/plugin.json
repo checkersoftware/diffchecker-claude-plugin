@@ -2,7 +2,7 @@
   "name": "diffchecker",
   "displayName": "Diffchecker",
   "version": "0.2.6",
-  "description": "Compare and redline Word and PDF documents to highlight differences between versions, and diff text, images, and spreadsheets on your computer with Diffchecker Desktop.",
+  "description": "Compare text, images, and spreadsheets, or redline Word and PDF documents, on your computer with Diffchecker Desktop.",
   "author": {
     "name": "Diffchecker",
     "url": "https://www.diffchecker.com"
